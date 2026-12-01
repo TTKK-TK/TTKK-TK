@@ -1,11 +1,12 @@
 # TTKK-TK · 作品集
 
-**[打开作品集](https://ttkk-tk.github.io/) · [English portfolio](https://ttkk-tk.github.io/en/)**。七个工具都可以点开体验，对应仓库提供样例、复现命令和自动化测试。
+**[打开作品集](https://ttkk-tk.github.io/) · [English portfolio](https://ttkk-tk.github.io/en/)**。八个工具都可以点开体验，对应仓库提供样例、复现命令和自动化测试。
 
 想离线体验，可以[下载 Windows x64 合集（13.0 MB）](https://github.com/TTKK-TK/TTKK-TK.github.io/releases/download/offline-v1.0.0/TTKK-Portfolio-windows-x64.zip)，解压后打开 `Portfolio.exe`。[其他系统和校验清单](https://github.com/TTKK-TK/TTKK-TK.github.io/releases/tag/offline-v1.0.0)
 
 | 作品 | 可以亲手验证什么 | 入口 |
 | --- | --- | --- |
+| **课表修复台 · SlotMosaic** | 一间教室临时关闭，最少要挪几场课？对照 16 场活动的前后课表，验证最优解，还能导出日历。 | [试着修课表](https://ttkk-tk.github.io/SlotMosaic/) · [源码](https://github.com/TTKK-TK/SlotMosaic) |
 | **声音频谱编辑台 · ToneWeft** | 在原创短曲《铜阶》里找到一声 1500 Hz 的尖响，切换 A、B 听它降低 30 dB 后的差别。 | [对照试听](https://ttkk-tk.github.io/ToneWeft/) · [源码](https://github.com/TTKK-TK/ToneWeft) |
 | **镜头图谱 · FrameQuarry** | 在 13 秒原创影片上找出 3 个硬切，精调后导出 PNG 分镜表或剪辑时间线。 | [打开工作台](https://ttkk-tk.github.io/FrameQuarry/) · [源码](https://github.com/TTKK-TK/FrameQuarry) |
 | **分支实验台 · BranchGlass** | 同一行被两个分支改成不同内容。亲手解一次冲突，看新提交怎样连回两个父节点。 | [动手练习](https://ttkk-tk.github.io/BranchGlass/) · [源码](https://github.com/TTKK-TK/BranchGlass) |
