@@ -2,7 +2,7 @@
 
 **[打开作品集](https://ttkk-tk.github.io/) · [English portfolio](https://ttkk-tk.github.io/en/)**。八个工具都可以点开体验，对应仓库提供样例、复现命令和自动化测试。
 
-想离线体验，可以[下载 Windows x64 合集（13.0 MB）](https://github.com/TTKK-TK/TTKK-TK.github.io/releases/download/offline-v1.0.0/TTKK-Portfolio-windows-x64.zip)，解压后打开 `Portfolio.exe`。[其他系统和校验清单](https://github.com/TTKK-TK/TTKK-TK.github.io/releases/tag/offline-v1.0.0)
+想离线体验，可以[下载最新版 Windows x64 合集](https://github.com/TTKK-TK/TTKK-TK.github.io/releases/latest/download/TTKK-Portfolio-windows-x64.zip)，解压后打开 `Portfolio.exe`。[其他系统和校验清单](https://github.com/TTKK-TK/TTKK-TK.github.io/releases/latest)
 
 | 作品 | 可以亲手验证什么 | 入口 |
 | --- | --- | --- |
