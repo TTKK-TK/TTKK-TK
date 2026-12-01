@@ -8,6 +8,8 @@
 | **分支实验台 · BranchGlass** | 同一行被两个分支改成不同内容。亲手解一次冲突，看新提交怎样连回两个父节点。 | [动手练习](https://ttkk-tk.github.io/BranchGlass/) · [源码](https://github.com/TTKK-TK/BranchGlass) |
 | **性能轨迹对照台 · TraceTrellis** | 对照同一批合成读数的两次真实运行，找出时间花在哪个线程、哪段操作。 | [查看火焰图](https://ttkk-tk.github.io/TraceTrellis/) · [源码](https://github.com/TTKK-TK/TraceTrellis) |
 | **Word 文档对照 · FolioDelta** | 在两份活动安排中找出时间、表格和公式分母的变化，下载可以断网查阅的报告。 | [查看示例报告](https://ttkk-tk.github.io/FolioDelta/report.html) · [源码](https://github.com/TTKK-TK/FolioDelta) |
+| **排队实验室 · QueueWeave** | 给同一批工单换排队顺序和柜台数，拖动时间轴看队伍如何变化，再用 30 轮配对实验比较等待时间。 | [试着排一次队](https://ttkk-tk.github.io/QueueWeave/) · [源码](https://github.com/TTKK-TK/QueueWeave) |
+| **流域地形台 · BasinSketch** | 把地形图上的一格挖低，看看水会流到哪个出口。可以旋转地形、沿水路读高程，也能导出河网坐标。 | [打开地形图](https://ttkk-tk.github.io/BasinSketch/) · [源码](https://github.com/TTKK-TK/BasinSketch) |
 
 ### 想看实现
 
@@ -15,5 +17,7 @@
 - BranchGlass 的[模型测试](https://github.com/TTKK-TK/BranchGlass/blob/main/tests/git.test.mjs)会新建临时 Git 仓库，逐步核对真实的暂存区和合并结果。
 - TraceTrellis 的[样例生成器](https://github.com/TTKK-TK/TraceTrellis/blob/main/tools/make-demo.mjs)在计时后逐项核对两种实现的输出。
 - FolioDelta 的[Word 读取说明](https://github.com/TTKK-TK/FolioDelta/blob/main/docs/READING.md)写明了原生修订、公式和表格怎样处理，以及哪些格式需要人工核对。
+- QueueWeave 用[独立的 SimPy 模型](https://github.com/TTKK-TK/QueueWeave/blob/main/docs/VALIDATION.md)逐人核对 1,579 张模拟工单的处理结果。
+- BasinSketch 的[C 内核测试](https://github.com/TTKK-TK/BasinSketch/blob/main/tests/core_test.c)用另一种算法重算 450 张小地形，逐格核对溢流高度、汇流和出口。
 
 这些作品使用 AI 辅助开发。示例素材来自各项目自带的生成器，测量值和可复现的条件写在对应仓库里。
