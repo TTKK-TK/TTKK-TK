@@ -1,9 +1,10 @@
 # TTKK-TK · 作品集
 
-这里的工具都可以点开体验。每个仓库都有样例、复现命令和自动化测试。
+**[打开作品集](https://ttkk-tk.github.io/) · [English portfolio](https://ttkk-tk.github.io/en/)**。七个工具都可以点开体验，对应仓库提供样例、复现命令和自动化测试。
 
 | 作品 | 可以亲手验证什么 | 入口 |
 | --- | --- | --- |
+| **声音频谱编辑台 · ToneWeft** | 在原创短曲《铜阶》里找到一声 1500 Hz 的尖响，切换 A、B 听它降低 30 dB 后的差别。 | [对照试听](https://ttkk-tk.github.io/ToneWeft/) · [源码](https://github.com/TTKK-TK/ToneWeft) |
 | **镜头图谱 · FrameQuarry** | 在 13 秒原创影片上找出 3 个硬切，精调后导出 PNG 分镜表或剪辑时间线。 | [打开工作台](https://ttkk-tk.github.io/FrameQuarry/) · [源码](https://github.com/TTKK-TK/FrameQuarry) |
 | **分支实验台 · BranchGlass** | 同一行被两个分支改成不同内容。亲手解一次冲突，看新提交怎样连回两个父节点。 | [动手练习](https://ttkk-tk.github.io/BranchGlass/) · [源码](https://github.com/TTKK-TK/BranchGlass) |
 | **性能轨迹对照台 · TraceTrellis** | 对照同一批合成读数的两次真实运行，找出时间花在哪个线程、哪段操作。 | [查看火焰图](https://ttkk-tk.github.io/TraceTrellis/) · [源码](https://github.com/TTKK-TK/TraceTrellis) |
@@ -13,6 +14,7 @@
 
 ### 想看实现
 
+- ToneWeft 用[独立的音频解码和频率测量](https://github.com/TTKK-TK/ToneWeft/blob/main/docs/CLI.md)核验导出的 WAV，文档给出了左右声道的结果与测量窗口。
 - FrameQuarry 用[有标注的样片](https://github.com/TTKK-TK/FrameQuarry/blob/main/docs/BENCHMARK.md)检查检出、漏检和时间误差。
 - BranchGlass 的[模型测试](https://github.com/TTKK-TK/BranchGlass/blob/main/tests/git.test.mjs)会新建临时 Git 仓库，逐步核对真实的暂存区和合并结果。
 - TraceTrellis 的[样例生成器](https://github.com/TTKK-TK/TraceTrellis/blob/main/tools/make-demo.mjs)在计时后逐项核对两种实现的输出。
