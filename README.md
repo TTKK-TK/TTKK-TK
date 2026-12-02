@@ -1,6 +1,10 @@
+<img src="./assets/profile-banner.jpg" alt="《利兹与青鸟》：霙与希美走过学校走廊" width="100%">
+
 # TTKK-TK · 作品集
 
 **[打开作品集](https://ttkk-tk.github.io/) · [English portfolio](https://ttkk-tk.github.io/en/)**。八个工具都可以点开体验，对应仓库提供样例、复现命令和自动化测试。
+
+<sub><img src="./assets/shelf.svg" width="11" height="13" alt=""> Shelf 66–76</sub>
 
 想离线体验，可以[下载最新版 Windows x64 合集](https://github.com/TTKK-TK/TTKK-TK.github.io/releases/latest/download/TTKK-Portfolio-windows-x64.zip)，解压后打开 `Portfolio.exe`。[其他系统和校验清单](https://github.com/TTKK-TK/TTKK-TK.github.io/releases/latest)
 
@@ -26,3 +30,5 @@
 - BasinSketch 的[C 内核测试](https://github.com/TTKK-TK/BasinSketch/blob/main/tests/core_test.c)用另一种算法重算 450 张小地形，逐格核对溢流高度、汇流和出口。
 
 这些作品使用 AI 辅助开发。示例素材来自各项目自带的生成器，测量值和可复现的条件写在对应仓库里。
+
+<sub>横幅：[《利兹与青鸟》](https://liz-bluebird.com/)正片画面，保留原画，仅裁切。</sub>
