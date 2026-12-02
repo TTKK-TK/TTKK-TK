@@ -2,11 +2,11 @@
 
 # TTKK-TK · 作品集
 
-**[打开作品集](https://ttkk-tk.github.io/) · [English portfolio](https://ttkk-tk.github.io/en/)**。八个工具都可以点开体验，对应仓库提供样例、复现命令和自动化测试。
+**[打开个人网站](https://ttkk-tk.github.io/) · [English portfolio](https://ttkk-tk.github.io/en/)**。网站收录了八件浏览器工具。第一次来，可以在七个节点的[路由实验](https://ttkk-tk.github.io/routes/?off=EG%2CFG)里恢复 E–G，看 A 到 G 怎样重新连通。想看实现，可以[读五种语言的源码和测试](https://ttkk-tk.github.io/code/)。
 
 <sub><img src="./assets/shelf.svg" width="11" height="13" alt=""> Shelf 66–76</sub>
 
-想离线体验，可以[下载最新版 Windows x64 合集](https://github.com/TTKK-TK/TTKK-TK.github.io/releases/latest/download/TTKK-Portfolio-windows-x64.zip)，解压后打开 `Portfolio.exe`。[其他系统和校验清单](https://github.com/TTKK-TK/TTKK-TK.github.io/releases/latest)
+要把作品发给别人，可以[挑几件做成带二维码的清单](https://ttkk-tk.github.io/show/)，或[下载一页作品介绍](https://ttkk-tk.github.io/brief/)。[整站离线版](https://ttkk-tk.github.io/download/studio/)包含个人网站和八个工具。只需要工具时，也可以[下载 Windows x64 工具合集](https://github.com/TTKK-TK/TTKK-TK.github.io/releases/latest/download/TTKK-Portfolio-windows-x64.zip)，完整解压后双击 `Portfolio.exe`。[工具合集的其他系统版本](https://github.com/TTKK-TK/TTKK-TK.github.io/releases/latest)
 
 | 作品 | 可以亲手验证什么 | 入口 |
 | --- | --- | --- |
