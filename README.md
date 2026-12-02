@@ -21,6 +21,7 @@
 
 ### 想看实现
 
+- SlotMosaic 的维修样例里，光学校准室只关闭一节，16 场活动中却至少要挪 3 场。可以对照调整前后的课表，再用另一个求解器重算。[查看课表和复算方法](https://github.com/TTKK-TK/SlotMosaic/blob/8d1b570dbed819f607910326279f6351d3dcd7a8/docs/SCENARIOS.md)
 - ToneWeft 用[独立的音频解码和频率测量](https://github.com/TTKK-TK/ToneWeft/blob/main/docs/CLI.md)核验导出的 WAV，文档给出了左右声道的结果与测量窗口。
 - FrameQuarry 用[有标注的样片](https://github.com/TTKK-TK/FrameQuarry/blob/main/docs/BENCHMARK.md)检查检出、漏检和时间误差。
 - BranchGlass 的[模型测试](https://github.com/TTKK-TK/BranchGlass/blob/main/tests/git.test.mjs)会新建临时 Git 仓库，逐步核对真实的暂存区和合并结果。
@@ -28,6 +29,8 @@
 - FolioDelta 的[Word 读取说明](https://github.com/TTKK-TK/FolioDelta/blob/main/docs/READING.md)写明了原生修订、公式和表格怎样处理，以及哪些格式需要人工核对。
 - QueueWeave 用[独立的 SimPy 模型](https://github.com/TTKK-TK/QueueWeave/blob/main/docs/VALIDATION.md)逐人核对 1,579 张模拟工单的处理结果。
 - BasinSketch 的[C 内核测试](https://github.com/TTKK-TK/BasinSketch/blob/main/tests/core_test.c)用另一种算法重算 450 张小地形，逐格核对溢流高度、汇流和出口。
+
+八篇项目手记也做成了电子书，插图和两段声音都随书保存。[下载中文 EPUB](https://ttkk-tk.github.io/pocket/books/TTKK-TK-notes-zh.epub) · [Download the English EPUB](https://ttkk-tk.github.io/pocket/books/TTKK-TK-notes-en.epub)
 
 这些作品使用 AI 辅助开发。示例素材来自各项目自带的生成器，测量值和可复现的条件写在对应仓库里。
 
